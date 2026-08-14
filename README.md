@@ -13,7 +13,7 @@ Follow these simple steps to download your pictures and videos from ProCare:
 2. **Copy the Script:**
    - Highlight and copy this text:
      ```
-     javascript:var js = document.createElement('script');js.src = 'https://bit.ly/37fHdcX';document.querySelectorAll('head')[0].appendChild(js)
+     javascript:var js = document.createElement('script');js.src = 'https://corbantek.github.io/procare-media-downloader/index.js';document.querySelectorAll('head')[0].appendChild(js)
      ```
 
 3. **Use the Script:**
